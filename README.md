@@ -3,6 +3,8 @@
 This project implements a **hybrid quantum–classical approach for image denoising**.  
 The method divides an image into **8×8 patches**, processes each patch using a quantum-inspired model, and reconstructs the final denoised image.
 
+**Paper:** Wasu, Kaur, Pannu, "Quantum Computing Based Image Denoising", accepted at OCIT 2026. Accepted version, © IEEE, posted per IEEE policy: [PDF](https://github.com/Taranum01/Quantum-Computing-Based-Image-Denoising/blob/main/Quantum-Computing-Based-Image-Denoising-OCIT2026.pdf)
+
 ## Overview
 
 The project compares the proposed **Hybrid Quantum Model (HQM)** with classical denoising techniques:
